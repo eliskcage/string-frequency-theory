@@ -1,7 +1,7 @@
 # String Frequency Theory
 ### Emotional States as Measurable Frequency — Pain, Pleasure, and the Cognitive Cost of Both
 
-**Author:** Daniel John Chipchase
+**Discoverers:** Daniel John Chipchase (eliskcage) & Robert Fungayi Anderson
 **Date:** 26 March 2026
 **Status:** Public domain disclosure + patent pending (GB, filing in progress)
 
@@ -170,4 +170,4 @@ If it is wrong, show the data. If it is right, the data will show it.
 
 MIT — use freely, attribute the author.
 
-Daniel John Chipchase, Somerset, UK. 26 March 2026.
+Daniel John Chipchase (eliskcage) & Robert Fungayi Anderson. 26 March 2026.

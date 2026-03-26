@@ -1,7 +1,7 @@
 # Formal Patent Claims
 ## String Frequency Theory: Physiological-Cognitive Mapping via Emotional Frequency Encoding
 
-**Inventor:** Daniel John Chipchase
+**Inventors/Discoverers:** Daniel John Chipchase (eliskcage) & Robert Fungayi Anderson
 **Date of disclosure:** 26 March 2026
 **Filing status:** GB patent pending (continuation of The Living Equation, Chipchase 2026)
 
@@ -41,4 +41,4 @@ A system and method for encoding emotional and physiological states as discrete 
 ---
 
 *This document constitutes public disclosure establishing priority of authorship.*
-*Daniel John Chipchase — 26 March 2026*
+*Daniel John Chipchase (eliskcage) & Robert Fungayi Anderson — 26 March 2026*
